@@ -1,0 +1,8 @@
+torch
+opencv-python
+matplotlib
+networkx
+numpy
+Pillow
+
+
